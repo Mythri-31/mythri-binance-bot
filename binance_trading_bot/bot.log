@@ -1,0 +1,13 @@
+2025-12-30 11:46:24,721 - ERROR - Market Order Failed: APIError(code=-2014): API-key format invalid.
+2025-12-30 11:53:53,228 - ERROR - Market order failed: APIError(code=-2014): API-key format invalid.
+2025-12-30 11:53:53,229 - WARNING - API authentication failed. Generating mock successful order.
+2025-12-30 11:53:53,239 - INFO - Mock Order: {'orderId': '75397ec1-8a99-43a3-8289-25ce14143f29', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'price': 'MARKET', 'executedQty': 0.01, 'updateTime': '2025-12-30 11:53:53', 'note': 'Mock order generated due to API key restriction'}
+2025-12-30 12:10:22,033 - ERROR - Market order failed: APIError(code=-2014): API-key format invalid.
+2025-12-30 12:10:22,035 - WARNING - API authentication failed. Falling back to mock order execution.
+2025-12-30 12:10:22,035 - INFO - Mock Order Generated: {'orderId': '66a95fe7-b5a1-4f9e-b5d5-63f24626a267', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'price': 'MARKET', 'stopPrice': None, 'executedQty': 0.01, 'updateTime': '2025-12-30 12:10:22', 'note': 'Mock order generated due to API key restriction'}
+2025-12-30 12:11:02,713 - ERROR - Limit order failed: APIError(code=-2014): API-key format invalid.
+2025-12-30 12:11:02,714 - WARNING - API authentication failed. Falling back to mock order execution.
+2025-12-30 12:11:02,714 - INFO - Mock Order Generated: {'orderId': '9a663ed1-abcb-474d-aee9-e1f35f9d7a7e', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'status': 'FILLED', 'price': 42000.0, 'stopPrice': None, 'executedQty': 0.01, 'updateTime': '2025-12-30 12:11:02', 'note': 'Mock order generated due to API key restriction'}
+2025-12-30 12:14:37,694 - ERROR - Stop-Limit order failed: APIError(code=-2014): API-key format invalid.
+2025-12-30 12:14:37,695 - WARNING - API authentication failed. Falling back to mock order execution.
+2025-12-30 12:14:37,695 - INFO - Mock Order Generated: {'orderId': '770ad36b-096e-4eae-afcc-e4d78432715c', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_LIMIT', 'status': 'FILLED', 'price': 41900.0, 'stopPrice': 42000.0, 'executedQty': 0.01, 'updateTime': '2025-12-30 12:14:37', 'note': 'Mock order generated due to API key restriction'}
